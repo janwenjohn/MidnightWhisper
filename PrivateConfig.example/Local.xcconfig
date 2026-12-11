@@ -1,0 +1,4 @@
+// Copy PrivateConfig.example/ -> PrivateConfig/ and fill in your own Apple Team ID & Bundle ID.
+DEVELOPMENT_TEAM = YOUR_APPLE_TEAM_ID
+APP_BUNDLE_IDENTIFIER = com.yourname.midnightwhisper
+TESTS_BUNDLE_IDENTIFIER = com.yourname.midnightwhisper.tests

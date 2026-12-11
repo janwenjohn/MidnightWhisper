@@ -1,0 +1,7 @@
+// Open-source default signing configuration (no personal Apple Team ID or domain).
+DEVELOPMENT_TEAM =
+APP_BUNDLE_IDENTIFIER = com.example.midnightwhisper
+TESTS_BUNDLE_IDENTIFIER = com.example.midnightwhisper.tests
+
+// Automatically includes your personal signing overrides if present (gitignored).
+#include? "../PrivateConfig/Local.xcconfig"

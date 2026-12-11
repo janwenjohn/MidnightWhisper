@@ -1,0 +1,11 @@
+# macOS & Xcode
+.DS_Store
+*.xcuserstate
+xcuserdata/
+DerivedData/
+build/
+.build/
+
+# Personal secrets, signing & local overrides (NEVER commit)
+PrivateConfig/
+/key

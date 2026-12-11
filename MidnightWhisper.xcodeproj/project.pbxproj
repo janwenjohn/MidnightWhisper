@@ -1,0 +1,507 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		FF0000000000000000000003 /* MidnightWhisperApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000003 /* MidnightWhisperApp.swift */; };
+		FF0000000000000000000005 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000005 /* Assets.xcassets */; };
+		FF0000000000000000000006 /* Persona.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000006 /* Persona.swift */; };
+		FF0000000000000000000007 /* Message.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000007 /* Message.swift */; };
+		FF0000000000000000000008 /* WSMessage.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000008 /* WSMessage.swift */; };
+		FF0000000000000000000009 /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000009 /* APIClient.swift */; };
+		FF000000000000000000000A /* WebSocketClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000000000000000000000A /* WebSocketClient.swift */; };
+		FF000000000000000000000B /* AudioSessionManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000000000000000000000B /* AudioSessionManager.swift */; };
+		FF000000000000000000000C /* VoiceCaptureEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000000000000000000000C /* VoiceCaptureEngine.swift */; };
+		FF000000000000000000000D /* AudioStreamPlayer.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000000000000000000000D /* AudioStreamPlayer.swift */; };
+		FF000000000000000000000E /* ChatViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000000000000000000000E /* ChatViewModel.swift */; };
+		FF000000000000000000000F /* Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000000000000000000000F /* Theme.swift */; };
+		FF0000000000000000000010 /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000010 /* ChatView.swift */; };
+		FF0000000000000000000011 /* LiveCallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000011 /* LiveCallView.swift */; };
+		FF0000000000000000000012 /* PersonaSheet.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000012 /* PersonaSheet.swift */; };
+		FF0000000000000000000013 /* SettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000013 /* SettingsView.swift */; };
+		FF0000000000000000000014 /* MidnightWhisperTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000014 /* MidnightWhisperTests.swift */; };
+		FF0000000000000000000015 /* LocalStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000015 /* LocalStore.swift */; };
+		FF0000000000000000000016 /* SplashLLMClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000016 /* SplashLLMClient.swift */; };
+		FF0000000000000000000017 /* SmartSentenceSplitter.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000017 /* SmartSentenceSplitter.swift */; };
+		FF0000000000000000000018 /* FishAudioTTSClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000018 /* FishAudioTTSClient.swift */; };
+		FF0000000000000000000019 /* SpeechRecognizerService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE0000000000000000000019 /* SpeechRecognizerService.swift */; };
+		FF000000000000000000001A /* EndpointSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE000000000000000000001A /* EndpointSettings.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		BB0000000000000000000004 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = BB0000000000000000000001;
+			remoteInfo = MidnightWhisper;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		EE0000000000000000000001 /* MidnightWhisper.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MidnightWhisper.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE0000000000000000000002 /* MidnightWhisperTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MidnightWhisperTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		EE0000000000000000000003 /* MidnightWhisperApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MidnightWhisperApp.swift; sourceTree = "<group>"; };
+		EE0000000000000000000004 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		EE0000000000000000000005 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		EE0000000000000000000006 /* Persona.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Persona.swift; sourceTree = "<group>"; };
+		EE0000000000000000000007 /* Message.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Message.swift; sourceTree = "<group>"; };
+		EE0000000000000000000008 /* WSMessage.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WSMessage.swift; sourceTree = "<group>"; };
+		EE0000000000000000000009 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		EE000000000000000000000A /* WebSocketClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WebSocketClient.swift; sourceTree = "<group>"; };
+		EE000000000000000000000B /* AudioSessionManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioSessionManager.swift; sourceTree = "<group>"; };
+		EE000000000000000000000C /* VoiceCaptureEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = VoiceCaptureEngine.swift; sourceTree = "<group>"; };
+		EE000000000000000000000D /* AudioStreamPlayer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioStreamPlayer.swift; sourceTree = "<group>"; };
+		EE000000000000000000000E /* ChatViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatViewModel.swift; sourceTree = "<group>"; };
+		EE000000000000000000000F /* Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Theme.swift; sourceTree = "<group>"; };
+		EE0000000000000000000010 /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		EE0000000000000000000011 /* LiveCallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LiveCallView.swift; sourceTree = "<group>"; };
+		EE0000000000000000000012 /* PersonaSheet.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersonaSheet.swift; sourceTree = "<group>"; };
+		EE0000000000000000000013 /* SettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SettingsView.swift; sourceTree = "<group>"; };
+		EE0000000000000000000014 /* MidnightWhisperTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MidnightWhisperTests.swift; sourceTree = "<group>"; };
+		EE0000000000000000000015 /* LocalStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocalStore.swift; sourceTree = "<group>"; };
+		EE0000000000000000000016 /* SplashLLMClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SplashLLMClient.swift; sourceTree = "<group>"; };
+		EE0000000000000000000017 /* SmartSentenceSplitter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SmartSentenceSplitter.swift; sourceTree = "<group>"; };
+		EE0000000000000000000018 /* FishAudioTTSClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FishAudioTTSClient.swift; sourceTree = "<group>"; };
+		EE0000000000000000000019 /* SpeechRecognizerService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeechRecognizerService.swift; sourceTree = "<group>"; };
+		EE000000000000000000001A /* EndpointSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EndpointSettings.swift; sourceTree = "<group>"; };
+		EE000000000000000000001C /* Signing.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Config/Signing.xcconfig; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		CC0000000000000000000002 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC0000000000000000000005 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		AA0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000004 /* MidnightWhisper */,
+				AA0000000000000000000009 /* MidnightWhisperTests */,
+				EE000000000000000000001C /* Signing.xcconfig */,
+				AA0000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				EE0000000000000000000001 /* MidnightWhisper.app */,
+				EE0000000000000000000002 /* MidnightWhisperTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000004 /* MidnightWhisper */ = {
+			isa = PBXGroup;
+			children = (
+				EE0000000000000000000003 /* MidnightWhisperApp.swift */,
+				EE0000000000000000000004 /* Info.plist */,
+				EE0000000000000000000005 /* Assets.xcassets */,
+				AA0000000000000000000005 /* Models */,
+				AA0000000000000000000006 /* Services */,
+				AA0000000000000000000007 /* ViewModels */,
+				AA0000000000000000000008 /* Views */,
+			);
+			path = MidnightWhisper;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000005 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				EE0000000000000000000006 /* Persona.swift */,
+				EE0000000000000000000007 /* Message.swift */,
+				EE0000000000000000000008 /* WSMessage.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000006 /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				EE0000000000000000000009 /* APIClient.swift */,
+				EE000000000000000000000A /* WebSocketClient.swift */,
+				EE000000000000000000000B /* AudioSessionManager.swift */,
+				EE000000000000000000000C /* VoiceCaptureEngine.swift */,
+				EE000000000000000000000D /* AudioStreamPlayer.swift */,
+				EE0000000000000000000015 /* LocalStore.swift */,
+				EE0000000000000000000016 /* SplashLLMClient.swift */,
+				EE0000000000000000000017 /* SmartSentenceSplitter.swift */,
+				EE0000000000000000000018 /* FishAudioTTSClient.swift */,
+				EE0000000000000000000019 /* SpeechRecognizerService.swift */,
+				EE000000000000000000001A /* EndpointSettings.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000007 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				EE000000000000000000000E /* ChatViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000008 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				EE000000000000000000000F /* Theme.swift */,
+				EE0000000000000000000010 /* ChatView.swift */,
+				EE0000000000000000000011 /* LiveCallView.swift */,
+				EE0000000000000000000012 /* PersonaSheet.swift */,
+				EE0000000000000000000013 /* SettingsView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000009 /* MidnightWhisperTests */ = {
+			isa = PBXGroup;
+			children = (
+				EE0000000000000000000014 /* MidnightWhisperTests.swift */,
+			);
+			path = MidnightWhisperTests;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		BB0000000000000000000001 /* MidnightWhisper */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD0000000000000000000004 /* Build configuration list for PBXNativeTarget "MidnightWhisper" */;
+			buildPhases = (
+				CC0000000000000000000001 /* Sources */,
+				CC0000000000000000000002 /* Frameworks */,
+				CC0000000000000000000003 /* Resources */,
+				CC0000000000000000000007 /* Inject Optional PrivateConfig */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MidnightWhisper;
+			productName = MidnightWhisper;
+			productReference = EE0000000000000000000001 /* MidnightWhisper.app */;
+			productType = "com.apple.product-type.application";
+		};
+		BB0000000000000000000002 /* MidnightWhisperTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = DD0000000000000000000007 /* Build configuration list for PBXNativeTarget "MidnightWhisperTests" */;
+			buildPhases = (
+				CC0000000000000000000004 /* Sources */,
+				CC0000000000000000000005 /* Frameworks */,
+				CC0000000000000000000006 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				BB0000000000000000000003 /* PBXTargetDependency */,
+			);
+			name = MidnightWhisperTests;
+			productName = MidnightWhisperTests;
+			productReference = EE0000000000000000000002 /* MidnightWhisperTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					BB0000000000000000000001 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+					BB0000000000000000000002 = {
+						CreatedOnToolsVersion = 16.0;
+						TestTargetID = BB0000000000000000000001;
+					};
+				};
+			};
+			buildConfigurationList = DD0000000000000000000001 /* Build configuration list for PBXProject "MidnightWhisper" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = zh-Hans;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = AA0000000000000000000002;
+			productRefGroup = AA0000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				BB0000000000000000000001 /* MidnightWhisper */,
+				BB0000000000000000000002 /* MidnightWhisperTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		CC0000000000000000000003 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF0000000000000000000005 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC0000000000000000000006 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		CC0000000000000000000007 /* Inject Optional PrivateConfig */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+			);
+			name = "Inject Optional PrivateConfig";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "# Optional personal overlay (gitignored). Skipped cleanly on open-source builds.\nPRIVATE_DIR=\"${SRCROOT}/PrivateConfig\"\nDEST_DIR=\"${TARGET_BUILD_DIR}/${UNLOCALIZED_RESOURCES_FOLDER_PATH}\"\nif [ -f \"${PRIVATE_DIR}/key\" ]; then\n  cp \"${PRIVATE_DIR}/key\" \"${DEST_DIR}/key\"\nfi\nif [ -f \"${PRIVATE_DIR}/local_overrides.json\" ]; then\n  cp \"${PRIVATE_DIR}/local_overrides.json\" \"${DEST_DIR}/local_overrides.json\"\nfi\n";
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		CC0000000000000000000001 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF0000000000000000000003 /* MidnightWhisperApp.swift in Sources */,
+				FF0000000000000000000006 /* Persona.swift in Sources */,
+				FF0000000000000000000007 /* Message.swift in Sources */,
+				FF0000000000000000000008 /* WSMessage.swift in Sources */,
+				FF0000000000000000000009 /* APIClient.swift in Sources */,
+				FF000000000000000000000A /* WebSocketClient.swift in Sources */,
+				FF000000000000000000000B /* AudioSessionManager.swift in Sources */,
+				FF000000000000000000000C /* VoiceCaptureEngine.swift in Sources */,
+				FF000000000000000000000D /* AudioStreamPlayer.swift in Sources */,
+				FF000000000000000000000E /* ChatViewModel.swift in Sources */,
+				FF000000000000000000000F /* Theme.swift in Sources */,
+				FF0000000000000000000010 /* ChatView.swift in Sources */,
+				FF0000000000000000000011 /* LiveCallView.swift in Sources */,
+				FF0000000000000000000012 /* PersonaSheet.swift in Sources */,
+				FF0000000000000000000013 /* SettingsView.swift in Sources */,
+				FF0000000000000000000015 /* LocalStore.swift in Sources */,
+				FF0000000000000000000016 /* SplashLLMClient.swift in Sources */,
+				FF0000000000000000000017 /* SmartSentenceSplitter.swift in Sources */,
+				FF0000000000000000000018 /* FishAudioTTSClient.swift in Sources */,
+				FF0000000000000000000019 /* SpeechRecognizerService.swift in Sources */,
+				FF000000000000000000001A /* EndpointSettings.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		CC0000000000000000000004 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				FF0000000000000000000014 /* MidnightWhisperTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		BB0000000000000000000003 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = BB0000000000000000000001 /* MidnightWhisper */;
+			targetProxy = BB0000000000000000000004 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		DD0000000000000000000002 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EE000000000000000000001C /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		DD0000000000000000000003 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = EE000000000000000000001C /* Signing.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		DD0000000000000000000005 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MidnightWhisper/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DD0000000000000000000006 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MidnightWhisper/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(APP_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		DD0000000000000000000008 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(TESTS_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MidnightWhisper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MidnightWhisper";
+			};
+			name = Debug;
+		};
+		DD0000000000000000000009 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(TESTS_BUNDLE_IDENTIFIER)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/MidnightWhisper.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/MidnightWhisper";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		DD0000000000000000000001 /* Build configuration list for PBXProject "MidnightWhisper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD0000000000000000000002 /* Debug */,
+				DD0000000000000000000003 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DD0000000000000000000004 /* Build configuration list for PBXNativeTarget "MidnightWhisper" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD0000000000000000000005 /* Debug */,
+				DD0000000000000000000006 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		DD0000000000000000000007 /* Build configuration list for PBXNativeTarget "MidnightWhisperTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				DD0000000000000000000008 /* Debug */,
+				DD0000000000000000000009 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = AA0000000000000000000001 /* Project object */;
+}
