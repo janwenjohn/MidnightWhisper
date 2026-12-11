@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/b4cdb9ad-9795-4c74-98cc-4922eccf9e03
+
 # 夜半私语 · Midnight Whisper
 
 ![Midnight Whisper Logo](MidnightWhisper/Assets.xcassets/AppIcon.appiconset/AppIcon.png)
